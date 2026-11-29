@@ -1,7 +1,7 @@
 <!-- Banner -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Hi,%20I'm%20Kael&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20Game%20Maker%20%E2%80%A2%20Lifelong%20Learner&descSize=18&descAlignY=60" width="100%" alt="banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Hi,%20I'm%20Jikel&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20Game%20Maker%20%E2%80%A2%20Lifelong%20Learner&descSize=18&descAlignY=60" width="100%" alt="banner"/>
 
 <!-- Typing animation -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=600&lines=Turning+ideas+into+code+%E2%9C%A8;Belajar+dan+bikin+sesuatu+setiap+hari+%F0%9F%92%BB;Based+in+Indonesia+%F0%9F%87%AE%F0%9F%87%A9" alt="typing"/>
