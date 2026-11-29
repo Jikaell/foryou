@@ -13,19 +13,7 @@
 
 </div>
 
----
-
-## 👋 Tentang Saya
-
-- 💻 Suka ngoprek kode dan membangun hal-hal baru dari nol
-- 🎮 Tertarik di game development dan sistem yang saling terhubung
-- 🌱 Sedang belajar banyak hal, terus berkembang setiap hari
-- 🇮🇩 Berasal dari Indonesia
-- 💬 Ngobrol soal coding, game, atau ide apa pun? Hubungi saya!
-
----
-
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -35,7 +23,7 @@
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -46,21 +34,8 @@
 
 </div>
 
----
 
-## 🚀 Project Pilihan
-
-| Project | Deskripsi |
-|---------|-----------|
-| 🎮 **Nama Project 1** | Deskripsi singkat project kamu di sini |
-| ⚙️ **Nama Project 2** | Deskripsi singkat project kamu di sini |
-| 🌐 **Nama Project 3** | Deskripsi singkat project kamu di sini |
-
-> Ganti isi tabel di atas dengan project asli kamu, atau hapus bagian ini kalau belum perlu.
-
----
-
-## 🤝 Terhubung dengan Saya
+## Terhubung dengan Saya
 
 <div align="center">
 
